@@ -1,0 +1,286 @@
+{
+  "mode": "offline simulation; frozen clock",
+  "baseline": {
+    "assignments": {
+      "A": {
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T04:30:00+00:00",
+          "2026-12-18T05:30:00+00:00"
+        ]
+      },
+      "C": {
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T08:30:00+00:00",
+          "2026-12-18T09:30:00+00:00"
+        ]
+      }
+    },
+    "blocked": {
+      "B": {
+        "reason": "capacity_conflict",
+        "failed_conditions": {
+          "candidate_window_too_short_or_outside_horizon": 416
+        }
+      }
+    },
+    "optimal": false,
+    "nodes": 0,
+    "eligible": 3,
+    "scheduled": 2
+  },
+  "planner": {
+    "id": "plan-d72534434177",
+    "version": 1,
+    "role": "ai-engineer",
+    "config_version": 1,
+    "created_at": "2026-12-14T03:30:00+00:00",
+    "expires_at": "2026-12-14T03:45:00+00:00",
+    "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+    "rows": [
+      {
+        "application": "A",
+        "candidate": "candidate-a",
+        "attempt": "A-r2",
+        "round": "r2",
+        "action": "book",
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T05:30:00+00:00",
+          "2026-12-18T06:30:00+00:00"
+        ],
+        "before": null,
+        "waiting_since": "2026-12-11T03:30:00+00:00"
+      },
+      {
+        "application": "B",
+        "candidate": "candidate-b",
+        "attempt": "B-r2",
+        "round": "r2",
+        "action": "book",
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T04:30:00+00:00",
+          "2026-12-18T05:30:00+00:00"
+        ],
+        "before": null,
+        "waiting_since": "2026-12-11T03:30:00+00:00"
+      },
+      {
+        "application": "C",
+        "candidate": "candidate-c",
+        "attempt": "C-r2",
+        "round": "r2",
+        "action": "book",
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T08:30:00+00:00",
+          "2026-12-18T09:30:00+00:00"
+        ],
+        "before": null,
+        "waiting_since": "2026-12-11T03:30:00+00:00"
+      }
+    ],
+    "blocked": {},
+    "optimal": true,
+    "nodes": 7,
+    "eligible": 3,
+    "scheduled": 3
+  },
+  "apply": {
+    "proposal": "plan-d72534434177",
+    "receipts": [
+      {
+        "application": "A",
+        "operation": "ce561553a7e42084e5109ccb3d5fff2395d1ebafcd475c9bc919953fb184e436",
+        "state": "succeeded",
+        "receipt": {
+          "event_id": "a0909862feccd39547708998cd315fbba446ff7d",
+          "etag": "1",
+          "status": "confirmed",
+          "verified_at": "2026-12-14T03:30:00+00:00"
+        }
+      },
+      {
+        "application": "B",
+        "operation": "74e7d3cb0a1851c7ac15d8498301da030078bc636987e30f0e4254844920fc46",
+        "state": "succeeded",
+        "receipt": {
+          "event_id": "7e907dbd6bf355f06da23801bd53cb66262ac10f",
+          "etag": "1",
+          "status": "confirmed",
+          "verified_at": "2026-12-14T03:30:00+00:00"
+        }
+      },
+      {
+        "application": "C",
+        "operation": "14698743368cab2005bde1bb56c5d8dd7487bfd4749086dfffb367abac7987fc",
+        "state": "succeeded",
+        "receipt": {
+          "event_id": "ebe9d82617d62b49e755ac2fc4e8a5a54dcc7929",
+          "etag": "1",
+          "status": "confirmed",
+          "verified_at": "2026-12-14T03:30:00+00:00"
+        }
+      }
+    ],
+    "complete": true,
+    "blocked": {}
+  },
+  "recovery": {
+    "id": "plan-89fa93b851ae",
+    "version": 2,
+    "role": "ai-engineer",
+    "config_version": 1,
+    "created_at": "2026-12-14T03:30:00+00:00",
+    "expires_at": "2026-12-14T03:45:00+00:00",
+    "fingerprint": "fc72c1562c8481ee2db7ea22b379d6048bba99ab0757ba758e1cffc842fab036",
+    "rows": [
+      {
+        "application": "B",
+        "candidate": "candidate-b",
+        "attempt": "B-r2",
+        "round": "r2",
+        "action": "keep",
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T04:30:00+00:00",
+          "2026-12-18T05:30:00+00:00"
+        ],
+        "before": {
+          "application": "B",
+          "booking_id": "B-r2",
+          "changes": 0,
+          "collisions": [],
+          "etag": "1",
+          "id": "B-r2",
+          "interval": [
+            "2026-12-18T04:30:00+00:00",
+            "2026-12-18T05:30:00+00:00"
+          ],
+          "interviewer": "dev",
+          "people": [
+            "candidate-b",
+            "dev",
+            "organizer"
+          ],
+          "reason": null,
+          "role": "ai-engineer",
+          "round": "r2",
+          "status": "confirmed"
+        },
+        "waiting_since": "2026-12-11T03:30:00+00:00"
+      },
+      {
+        "application": "C",
+        "candidate": "candidate-c",
+        "attempt": "C-r2",
+        "round": "r2",
+        "action": "keep",
+        "interviewer": "dev",
+        "interval": [
+          "2026-12-18T08:30:00+00:00",
+          "2026-12-18T09:30:00+00:00"
+        ],
+        "before": {
+          "application": "C",
+          "booking_id": "C-r2",
+          "changes": 0,
+          "collisions": [],
+          "etag": "1",
+          "id": "C-r2",
+          "interval": [
+            "2026-12-18T08:30:00+00:00",
+            "2026-12-18T09:30:00+00:00"
+          ],
+          "interviewer": "dev",
+          "people": [
+            "candidate-c",
+            "dev",
+            "organizer"
+          ],
+          "reason": null,
+          "role": "ai-engineer",
+          "round": "r2",
+          "status": "confirmed"
+        },
+        "waiting_since": "2026-12-11T03:30:00+00:00"
+      }
+    ],
+    "blocked": {
+      "A": {
+        "round": "r2",
+        "reason": "capacity_conflict",
+        "failed_conditions": {
+          "candidate_window_too_short_or_outside_horizon": 415,
+          "interviewer_unavailable": 1
+        },
+        "competing_applications": [
+          "B"
+        ],
+        "next_action": "Request one additional qualified interviewer interval or a new candidate window; preview again.",
+        "waiting_since": "2026-12-11T03:30:00+00:00",
+        "waiting_days": 3,
+        "last_availability_check": {
+          "organizer": "2026-12-14T03:30:00+00:00",
+          "dev": "2026-12-14T03:30:00+00:00",
+          "maya": "2026-12-14T03:30:00+00:00",
+          "raj": "2026-12-14T03:30:00+00:00"
+        },
+        "recovery_options": [
+          {
+            "change": "restore_interviewer_interval",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "requires_recruiter_authorization": true,
+            "changes_required": 1,
+            "validated_additional_interviews": 1,
+            "other_bookings_unchanged": true,
+            "preserves_candidate_time": true
+          },
+          {
+            "change": "confirm_interviewer_qualification",
+            "interviewer": "maya",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "requires_recruiter_authorization": true,
+            "changes_required": 1,
+            "validated_additional_interviews": 1,
+            "other_bookings_unchanged": true,
+            "preserves_candidate_time": true
+          },
+          {
+            "change": "confirm_interviewer_qualification",
+            "interviewer": "raj",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "requires_recruiter_authorization": true,
+            "changes_required": 1,
+            "validated_additional_interviews": 1,
+            "other_bookings_unchanged": true,
+            "preserves_candidate_time": true
+          }
+        ]
+      }
+    },
+    "optimal": true,
+    "nodes": 10,
+    "eligible": 3,
+    "scheduled": 2
+  },
+  "checks": {
+    "baseline_books_two": true,
+    "planner_books_three": true,
+    "batch_succeeded": true,
+    "recovery_blocks_only_A": true,
+    "recovery_keeps_B_C": true
+  }
+}

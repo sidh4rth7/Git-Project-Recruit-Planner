@@ -1,0 +1,13 @@
+{
+  "dedicated_test_resources": true,
+  "token_file": "/absolute/private/path/token.json",
+  "recruiter": "recruiter",
+  "spreadsheet_id": "REPLACE_WITH_DEDICATED_DEMO_SHEET_ID",
+  "decision_range": "Decisions!A:F",
+  "calendars": {
+    "organizer": "REPLACE_ORGANIZER@group.calendar.google.com",
+    "dev": "REPLACE_DEV@group.calendar.google.com",
+    "maya": "REPLACE_MAYA@group.calendar.google.com",
+    "raj": "REPLACE_RAJ@group.calendar.google.com"
+  }
+}

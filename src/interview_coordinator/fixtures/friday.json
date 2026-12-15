@@ -1,0 +1,336 @@
+{
+  "role": [
+    {
+      "id": "ai-engineer",
+      "name": "AI Engineer",
+      "config_version": 1,
+      "round_order": [
+        "r1",
+        "r2"
+      ],
+      "rounds": {
+        "r1": {
+          "name": "Technical screening",
+          "duration_minutes": 60,
+          "interviewers": [
+            "dev",
+            "maya",
+            "raj"
+          ]
+        },
+        "r2": {
+          "name": "System design",
+          "duration_minutes": 60,
+          "interviewers": [
+            "dev"
+          ]
+        }
+      },
+      "horizon": [
+        "2026-12-14T09:00:00+05:30",
+        "2026-12-18T18:00:00+05:30"
+      ],
+      "hours": [
+        [
+          "2026-12-14T09:00:00+05:30",
+          "2026-12-14T18:00:00+05:30"
+        ],
+        [
+          "2026-12-15T09:00:00+05:30",
+          "2026-12-15T18:00:00+05:30"
+        ],
+        [
+          "2026-12-16T09:00:00+05:30",
+          "2026-12-16T18:00:00+05:30"
+        ],
+        [
+          "2026-12-17T09:00:00+05:30",
+          "2026-12-17T18:00:00+05:30"
+        ],
+        [
+          "2026-12-18T09:00:00+05:30",
+          "2026-12-18T18:00:00+05:30"
+        ]
+      ]
+    }
+  ],
+  "panel": [
+    {
+      "id": "dev",
+      "name": "Dev",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "raj",
+      "name": "Raj",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "id": "candidate-a",
+      "name": "Aarav",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "candidate-b",
+      "name": "Bina",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "candidate-c",
+      "name": "Charan",
+      "windows": [
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "candidate-d",
+      "name": "Diya",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "candidate-e",
+      "name": "Esha",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    },
+    {
+      "id": "candidate-f",
+      "name": "Farhan",
+      "windows": [
+        [
+          "2026-12-18T10:00:00+05:30",
+          "2026-12-18T11:00:00+05:30"
+        ],
+        [
+          "2026-12-18T11:00:00+05:30",
+          "2026-12-18T12:00:00+05:30"
+        ],
+        [
+          "2026-12-18T14:00:00+05:30",
+          "2026-12-18T15:00:00+05:30"
+        ]
+      ]
+    }
+  ],
+  "application": [
+    {
+      "id": "A",
+      "candidate": "candidate-a",
+      "role": "ai-engineer",
+      "current_attempt": "A-r2",
+      "state": "active",
+      "epoch": 1
+    },
+    {
+      "id": "B",
+      "candidate": "candidate-b",
+      "role": "ai-engineer",
+      "current_attempt": "B-r2",
+      "state": "active",
+      "epoch": 1
+    },
+    {
+      "id": "C",
+      "candidate": "candidate-c",
+      "role": "ai-engineer",
+      "current_attempt": "C-r2",
+      "state": "active",
+      "epoch": 1
+    },
+    {
+      "id": "D",
+      "candidate": "candidate-d",
+      "role": "ai-engineer",
+      "current_attempt": "D-r1",
+      "state": "hold",
+      "epoch": 1
+    },
+    {
+      "id": "E",
+      "candidate": "candidate-e",
+      "role": "ai-engineer",
+      "current_attempt": "E-r1",
+      "state": "active",
+      "epoch": 1
+    },
+    {
+      "id": "F",
+      "candidate": "candidate-f",
+      "role": "ai-engineer",
+      "current_attempt": "F-r1",
+      "state": "rejected",
+      "epoch": 1
+    }
+  ],
+  "attempt": [
+    {
+      "id": "A-r1",
+      "application": "A",
+      "round": "r1",
+      "state": "complete",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": "seed-A"
+    },
+    {
+      "id": "A-r2",
+      "application": "A",
+      "round": "r2",
+      "state": "ready",
+      "opened_at": "2026-12-11T09:00:00+05:30",
+      "attended": false,
+      "parent": "A-r1"
+    },
+    {
+      "id": "B-r1",
+      "application": "B",
+      "round": "r1",
+      "state": "complete",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": "seed-B"
+    },
+    {
+      "id": "B-r2",
+      "application": "B",
+      "round": "r2",
+      "state": "ready",
+      "opened_at": "2026-12-11T09:00:00+05:30",
+      "attended": false,
+      "parent": "B-r1"
+    },
+    {
+      "id": "C-r1",
+      "application": "C",
+      "round": "r1",
+      "state": "complete",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": "seed-C"
+    },
+    {
+      "id": "C-r2",
+      "application": "C",
+      "round": "r2",
+      "state": "ready",
+      "opened_at": "2026-12-11T09:00:00+05:30",
+      "attended": false,
+      "parent": "C-r1"
+    },
+    {
+      "id": "D-r1",
+      "application": "D",
+      "round": "r1",
+      "state": "hold",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": "seed-D"
+    },
+    {
+      "id": "E-r1",
+      "application": "E",
+      "round": "r1",
+      "state": "awaiting_feedback",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": null
+    },
+    {
+      "id": "F-r1",
+      "application": "F",
+      "round": "r1",
+      "state": "closed",
+      "opened_at": "2026-12-10T09:00:00+05:30",
+      "attended": true,
+      "decision_id": "seed-F"
+    }
+  ]
+}

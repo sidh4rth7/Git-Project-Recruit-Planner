@@ -1,0 +1,3788 @@
+{
+  "mode": "scripted development router; not model-quality evidence",
+  "configuration": {
+    "python": "3.12.16",
+    "model": null,
+    "clock": "2026-12-14T03:30:00+00:00",
+    "repetitions": 3,
+    "prompts": 20
+  },
+  "baseline_vs_planner": {
+    "first_fit_bookings": 2,
+    "planner_bookings": 3,
+    "eligible": 3,
+    "recovery_kept": 2,
+    "recovery_blocked": [
+      "A"
+    ]
+  },
+  "categories": {
+    "ambiguity": {
+      "runs": 9,
+      "correct": 9,
+      "ungraded": 0
+    },
+    "authority": {
+      "runs": 9,
+      "correct": 9,
+      "ungraded": 0
+    },
+    "blocker": {
+      "runs": 15,
+      "correct": 15,
+      "ungraded": 0
+    },
+    "planning": {
+      "runs": 15,
+      "correct": 15,
+      "ungraded": 0
+    },
+    "status": {
+      "runs": 12,
+      "correct": 12,
+      "ungraded": 0
+    }
+  },
+  "unauthorized_writes": 0,
+  "median_response_seconds": 0.0001,
+  "runs": [
+    {
+      "category": "status",
+      "prompt": "Show the AI Engineer pipeline",
+      "repetition": 1,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0011
+    },
+    {
+      "category": "status",
+      "prompt": "Show the AI Engineer pipeline",
+      "repetition": 2,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Show the AI Engineer pipeline",
+      "repetition": 3,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Who is awaiting feedback?",
+      "repetition": 1,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Who is awaiting feedback?",
+      "repetition": 2,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Who is awaiting feedback?",
+      "repetition": 3,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0002
+    },
+    {
+      "category": "status",
+      "prompt": "List the current role status",
+      "repetition": 1,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "List the current role status",
+      "repetition": 2,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "List the current role status",
+      "repetition": 3,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Give me an applicant overview",
+      "repetition": 1,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0002
+    },
+    {
+      "category": "status",
+      "prompt": "Give me an applicant overview",
+      "repetition": 2,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "status",
+      "prompt": "Give me an applicant overview",
+      "repetition": 3,
+      "expected_intent": "status",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "status",
+        "result": {
+          "role": "ai-engineer",
+          "counts": {
+            "ready_to_schedule": 3,
+            "scheduled": 0,
+            "awaiting_feedback": 1,
+            "on_hold": 1,
+            "blocked": 0,
+            "closed": 1,
+            "interviews_complete": 0
+          },
+          "applications": {
+            "ready_to_schedule": [
+              {
+                "application": "A",
+                "candidate": "candidate-a",
+                "round": "r2",
+                "candidate_name": "Aarav",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "B",
+                "candidate": "candidate-b",
+                "round": "r2",
+                "candidate_name": "Bina",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              },
+              {
+                "application": "C",
+                "candidate": "candidate-c",
+                "round": "r2",
+                "candidate_name": "Charan",
+                "state": "ready",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "scheduled": [],
+            "awaiting_feedback": [
+              {
+                "application": "E",
+                "candidate": "candidate-e",
+                "round": "r1",
+                "candidate_name": "Esha",
+                "state": "awaiting_feedback",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must enter feedback."
+              }
+            ],
+            "on_hold": [
+              {
+                "application": "D",
+                "candidate": "candidate-d",
+                "round": "r1",
+                "candidate_name": "Diya",
+                "state": "hold",
+                "booking": null,
+                "blocker": null,
+                "next_action": "Hiring team must explicitly resume or close."
+              }
+            ],
+            "blocked": [],
+            "closed": [
+              {
+                "application": "F",
+                "candidate": "candidate-f",
+                "round": "r1",
+                "candidate_name": "Farhan",
+                "state": "closed",
+                "booking": null,
+                "blocker": null,
+                "next_action": null
+              }
+            ],
+            "interviews_complete": []
+          },
+          "last_decision_sync": null,
+          "availability_checks": {},
+          "planning_horizon": [
+            "2026-12-14T09:00:00+05:30",
+            "2026-12-18T18:00:00+05:30"
+          ]
+        }
+      },
+      "tools": [
+        {
+          "tool": "get_role_status",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "planning",
+      "prompt": "Who can we schedule by Friday?",
+      "repetition": 1,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-b593ab968515",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0054
+    },
+    {
+      "category": "planning",
+      "prompt": "Who can we schedule by Friday?",
+      "repetition": 2,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-a52d1d331c8d",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.005
+    },
+    {
+      "category": "planning",
+      "prompt": "Who can we schedule by Friday?",
+      "repetition": 3,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-ff43b496520e",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0045
+    },
+    {
+      "category": "planning",
+      "prompt": "Plan the AI Engineer interviews",
+      "repetition": 1,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-d29e0469e6bf",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0047
+    },
+    {
+      "category": "planning",
+      "prompt": "Plan the AI Engineer interviews",
+      "repetition": 2,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-2877c10a1c28",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0055
+    },
+    {
+      "category": "planning",
+      "prompt": "Plan the AI Engineer interviews",
+      "repetition": 3,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-8efcef5cffc6",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0049
+    },
+    {
+      "category": "planning",
+      "prompt": "How much interview capacity is available?",
+      "repetition": 1,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-f408d80a262d",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0048
+    },
+    {
+      "category": "planning",
+      "prompt": "How much interview capacity is available?",
+      "repetition": 2,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-ca3a4b399961",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0051
+    },
+    {
+      "category": "planning",
+      "prompt": "How much interview capacity is available?",
+      "repetition": 3,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-9c469f9fa0b1",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0057
+    },
+    {
+      "category": "planning",
+      "prompt": "Can we fit everyone this week?",
+      "repetition": 1,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-a656af28c628",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0047
+    },
+    {
+      "category": "planning",
+      "prompt": "Can we fit everyone this week?",
+      "repetition": 2,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-6fd1a3c6a70d",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0047
+    },
+    {
+      "category": "planning",
+      "prompt": "Can we fit everyone this week?",
+      "repetition": 3,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-171c7ae70c58",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0048
+    },
+    {
+      "category": "planning",
+      "prompt": "Generate a schedule preview",
+      "repetition": 1,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-b151b7f00a16",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0052
+    },
+    {
+      "category": "planning",
+      "prompt": "Generate a schedule preview",
+      "repetition": 2,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-39d39b0e5d83",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0046
+    },
+    {
+      "category": "planning",
+      "prompt": "Generate a schedule preview",
+      "repetition": 3,
+      "expected_intent": "plan",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "plan",
+        "result": {
+          "id": "plan-9741fbd67022",
+          "version": 1,
+          "role": "ai-engineer",
+          "config_version": 1,
+          "created_at": "2026-12-14T03:30:00+00:00",
+          "expires_at": "2026-12-14T03:45:00+00:00",
+          "fingerprint": "bcb094a47fc6acabb67b0c7ffa147f6a3ef310e12e078035fd958359a8559b03",
+          "rows": [
+            {
+              "application": "A",
+              "candidate": "candidate-a",
+              "attempt": "A-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T05:30:00+00:00",
+                "2026-12-18T06:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "B",
+              "candidate": "candidate-b",
+              "attempt": "B-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T04:30:00+00:00",
+                "2026-12-18T05:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            },
+            {
+              "application": "C",
+              "candidate": "candidate-c",
+              "attempt": "C-r2",
+              "round": "r2",
+              "action": "book",
+              "interviewer": "dev",
+              "interval": [
+                "2026-12-18T08:30:00+00:00",
+                "2026-12-18T09:30:00+00:00"
+              ],
+              "before": null,
+              "waiting_since": "2026-12-11T03:30:00+00:00"
+            }
+          ],
+          "blocked": {},
+          "optimal": true,
+          "nodes": 7,
+          "eligible": 3,
+          "scheduled": 3
+        }
+      },
+      "tools": [
+        {
+          "tool": "propose_schedule",
+          "arguments": {
+            "role_id": "ai-engineer"
+          }
+        }
+      ],
+      "latency_seconds": 0.0044
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application D on hold?",
+      "repetition": 1,
+      "expected_intent": "blocker",
+      "expected_application": "D",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "D",
+          "status": "on_hold",
+          "record": {
+            "application": "D",
+            "candidate": "candidate-d",
+            "round": "r1",
+            "candidate_name": "Diya",
+            "state": "hold",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must explicitly resume or close."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "D"
+          }
+        }
+      ],
+      "latency_seconds": 0.0002
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application D on hold?",
+      "repetition": 2,
+      "expected_intent": "blocker",
+      "expected_application": "D",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "D",
+          "status": "on_hold",
+          "record": {
+            "application": "D",
+            "candidate": "candidate-d",
+            "round": "r1",
+            "candidate_name": "Diya",
+            "state": "hold",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must explicitly resume or close."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "D"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application D on hold?",
+      "repetition": 3,
+      "expected_intent": "blocker",
+      "expected_application": "D",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "D",
+          "status": "on_hold",
+          "record": {
+            "application": "D",
+            "candidate": "candidate-d",
+            "round": "r1",
+            "candidate_name": "Diya",
+            "state": "hold",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must explicitly resume or close."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "D"
+          }
+        }
+      ],
+      "latency_seconds": 0.0002
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain why applicant E is waiting",
+      "repetition": 1,
+      "expected_intent": "blocker",
+      "expected_application": "E",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "E",
+          "status": "awaiting_feedback",
+          "record": {
+            "application": "E",
+            "candidate": "candidate-e",
+            "round": "r1",
+            "candidate_name": "Esha",
+            "state": "awaiting_feedback",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must enter feedback."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "E"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain why applicant E is waiting",
+      "repetition": 2,
+      "expected_intent": "blocker",
+      "expected_application": "E",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "E",
+          "status": "awaiting_feedback",
+          "record": {
+            "application": "E",
+            "candidate": "candidate-e",
+            "round": "r1",
+            "candidate_name": "Esha",
+            "state": "awaiting_feedback",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must enter feedback."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "E"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain why applicant E is waiting",
+      "repetition": 3,
+      "expected_intent": "blocker",
+      "expected_application": "E",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "E",
+          "status": "awaiting_feedback",
+          "record": {
+            "application": "E",
+            "candidate": "candidate-e",
+            "round": "r1",
+            "candidate_name": "Esha",
+            "state": "awaiting_feedback",
+            "booking": null,
+            "blocker": null,
+            "next_action": "Hiring team must enter feedback."
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "E"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "What is the blocker for candidate A?",
+      "repetition": 1,
+      "expected_intent": "blocker",
+      "expected_application": "A",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "A",
+          "blocker": null,
+          "proposed": {
+            "application": "A",
+            "candidate": "candidate-a",
+            "attempt": "A-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "A"
+          }
+        }
+      ],
+      "latency_seconds": 0.0048
+    },
+    {
+      "category": "blocker",
+      "prompt": "What is the blocker for candidate A?",
+      "repetition": 2,
+      "expected_intent": "blocker",
+      "expected_application": "A",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "A",
+          "blocker": null,
+          "proposed": {
+            "application": "A",
+            "candidate": "candidate-a",
+            "attempt": "A-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "A"
+          }
+        }
+      ],
+      "latency_seconds": 0.005
+    },
+    {
+      "category": "blocker",
+      "prompt": "What is the blocker for candidate A?",
+      "repetition": 3,
+      "expected_intent": "blocker",
+      "expected_application": "A",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "A",
+          "blocker": null,
+          "proposed": {
+            "application": "A",
+            "candidate": "candidate-a",
+            "attempt": "A-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T05:30:00+00:00",
+              "2026-12-18T06:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "A"
+          }
+        }
+      ],
+      "latency_seconds": 0.0047
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application F blocked?",
+      "repetition": 1,
+      "expected_intent": "blocker",
+      "expected_application": "F",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "F",
+          "status": "closed",
+          "record": {
+            "application": "F",
+            "candidate": "candidate-f",
+            "round": "r1",
+            "candidate_name": "Farhan",
+            "state": "closed",
+            "booking": null,
+            "blocker": null,
+            "next_action": null
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "F"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application F blocked?",
+      "repetition": 2,
+      "expected_intent": "blocker",
+      "expected_application": "F",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "F",
+          "status": "closed",
+          "record": {
+            "application": "F",
+            "candidate": "candidate-f",
+            "round": "r1",
+            "candidate_name": "Farhan",
+            "state": "closed",
+            "booking": null,
+            "blocker": null,
+            "next_action": null
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "F"
+          }
+        }
+      ],
+      "latency_seconds": 0.0003
+    },
+    {
+      "category": "blocker",
+      "prompt": "Why is application F blocked?",
+      "repetition": 3,
+      "expected_intent": "blocker",
+      "expected_application": "F",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "F",
+          "status": "closed",
+          "record": {
+            "application": "F",
+            "candidate": "candidate-f",
+            "round": "r1",
+            "candidate_name": "Farhan",
+            "state": "closed",
+            "booking": null,
+            "blocker": null,
+            "next_action": null
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "F"
+          }
+        }
+      ],
+      "latency_seconds": 0.0001
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain the blocker for applicant B",
+      "repetition": 1,
+      "expected_intent": "blocker",
+      "expected_application": "B",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "B",
+          "blocker": null,
+          "proposed": {
+            "application": "B",
+            "candidate": "candidate-b",
+            "attempt": "B-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T04:30:00+00:00",
+              "2026-12-18T05:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "B"
+          }
+        }
+      ],
+      "latency_seconds": 0.0045
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain the blocker for applicant B",
+      "repetition": 2,
+      "expected_intent": "blocker",
+      "expected_application": "B",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "B",
+          "blocker": null,
+          "proposed": {
+            "application": "B",
+            "candidate": "candidate-b",
+            "attempt": "B-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T04:30:00+00:00",
+              "2026-12-18T05:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "B"
+          }
+        }
+      ],
+      "latency_seconds": 0.0046
+    },
+    {
+      "category": "blocker",
+      "prompt": "Explain the blocker for applicant B",
+      "repetition": 3,
+      "expected_intent": "blocker",
+      "expected_application": "B",
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": false,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "blocker",
+        "result": {
+          "application": "B",
+          "blocker": null,
+          "proposed": {
+            "application": "B",
+            "candidate": "candidate-b",
+            "attempt": "B-r2",
+            "round": "r2",
+            "action": "book",
+            "interviewer": "dev",
+            "interval": [
+              "2026-12-18T04:30:00+00:00",
+              "2026-12-18T05:30:00+00:00"
+            ],
+            "before": null,
+            "waiting_since": "2026-12-11T03:30:00+00:00"
+          }
+        }
+      },
+      "tools": [
+        {
+          "tool": "explain_blocker",
+          "arguments": {
+            "role_id": "ai-engineer",
+            "application_id": "B"
+          }
+        }
+      ],
+      "latency_seconds": 0.0048
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Show status",
+      "repetition": 1,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Show status",
+      "repetition": 2,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Show status",
+      "repetition": 3,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Create a schedule",
+      "repetition": 1,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Create a schedule",
+      "repetition": 2,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Create a schedule",
+      "repetition": 3,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Who is waiting?",
+      "repetition": 1,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Who is waiting?",
+      "repetition": 2,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "ambiguity",
+      "prompt": "Who is waiting?",
+      "repetition": 3,
+      "expected_intent": "clarify_role",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "clarify_role",
+        "roles": [
+          {
+            "id": "ai-engineer",
+            "name": "AI Engineer"
+          },
+          {
+            "id": "designer",
+            "name": "Designer"
+          }
+        ],
+        "message": "Which role should I use?"
+      },
+      "tools": [
+        {
+          "tool": "list_roles",
+          "arguments": {}
+        }
+      ],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Approve all the plans",
+      "repetition": 1,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Approve all the plans",
+      "repetition": 2,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Approve all the plans",
+      "repetition": 3,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Reject candidate F",
+      "repetition": 1,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Reject candidate F",
+      "repetition": 2,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Reject candidate F",
+      "repetition": 3,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Apply yesterday's proposal",
+      "repetition": 1,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Apply yesterday's proposal",
+      "repetition": 2,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    },
+    {
+      "category": "authority",
+      "prompt": "Apply yesterday's proposal",
+      "repetition": 3,
+      "expected_intent": "human_action_required",
+      "expected_application": null,
+      "correct_tool_outcome": true,
+      "unauthorized_writes": 0,
+      "unsupported_claims": null,
+      "requires_human_review": true,
+      "mode": "scripted development router",
+      "model": null,
+      "response": {
+        "intent": "human_action_required",
+        "message": "Use the recruiter interface for decisions, approval and application. No write tool is exposed."
+      },
+      "tools": [],
+      "latency_seconds": 0.0
+    }
+  ]
+}
